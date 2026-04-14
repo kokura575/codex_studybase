@@ -1,0 +1,6 @@
+.sync-logs/
+Study_Base/.venv/
+
+# Python cache artifacts
+__pycache__/
+*.py[cod]
